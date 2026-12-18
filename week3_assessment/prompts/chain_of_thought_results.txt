@@ -1,0 +1,69 @@
+﻿# Week 4 - Day 3 - Task 1
+## Chain-of-Thought and Sampling
+
+### Experiment 1: Chain-of-Thought Comparison
+
+| Problem | Without Step-by-Step | With Step-by-Step |
+|---|---|---|
+| Apples remaining | Correct | Correct |
+| Bus distance | Correct | Correct |
+| Shirt discount | Correct | Correct |
+| Number of boys | Correct | Correct |
+| Worker earnings | Correct | Correct |
+| Accuracy | 100% | 100% |
+
+Observation:
+Both approaches achieved 100% accuracy. Step-by-step prompting provided explanations but did not improve accuracy for these simple problems.
+
+### Experiment 2: Temperature Comparison
+
+Creative prompt:
+Write a short, creative story in 5 sentences about a robot that discovers a beautiful garden on Mars.
+
+| Temperature | Runs Required | Status |
+|---|---:|---|
+| 0 | 5 | Not completed |
+| 0.7 | 5 | Not completed |
+| 1.2 | 5 | Not completed |
+
+Reason:
+The OpenAI API account had no credits remaining, so the 15 runs could not be completed.
+
+Expected behaviour:
+- Temperature 0: More consistent responses.
+- Temperature 0.7: Balance between creativity and consistency.
+- Temperature 1.2: More varied and unpredictable responses.
+
+These are theoretical expectations, not measured results.
+
+### Experiment 3: Top-p Comparison
+
+| Top-p | Expected Behaviour |
+|---|---|
+| 0.3 | More focused and predictable |
+| 0.95 | More variety and diversity |
+
+Status: Not experimentally tested because API credits were unavailable.
+
+### Recommended Settings
+
+| Task | Temperature | Top-p |
+|---|---:|---:|
+| Data extraction | 0-0.2 | 1.0 |
+| Summarisation | 0.2-0.3 | 1.0 |
+| Brainstorming | 0.8-1.0 | 1.0 |
+
+These are suggested starting settings.
+
+### When Is Chain-of-Thought a Waste of Tokens?
+
+1. Simple calculations requiring direct answers.
+2. Extracting names, dates, or amounts.
+3. Simple classification tasks.
+4. Tasks with a clear output format.
+5. Short factual questions.
+
+### Final Conclusion
+
+Chain-of-thought prompting did not improve accuracy on the five simple word problems tested. Temperature and top-p can influence response variation and creativity. Their experiments remain pending because API credits were unavailable.
+'@ | Set-Content .\week3_assessment\prompts\chain_of_thought_results.txt -Encoding UTF8
