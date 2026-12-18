@@ -1,0 +1,19 @@
+Resume 1:
+Ravi Kumar is a Python developer with 3 years of experience.
+He knows Python, Django, SQL and REST APIs.
+
+Resume 2:
+Priya Sharma is a data analyst with 5 years of experience.
+Her skills include Excel, Python, SQL, Power BI and Tableau.
+
+Resume 3:
+Arun Kumar is a Java developer with 2 years of experience.
+He works with Java, Spring Boot, MySQL and Git.
+
+Resume 4:
+Meena Raj is a machine learning engineer with 4 years of experience.
+She has skills in Python, TensorFlow, Scikit-learn and NLP.
+
+Resume 5:
+Karthik S is a frontend developer with 1 year of experience.
+He knows HTML, CSS, JavaScript and React.

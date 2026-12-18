@@ -1,0 +1,71 @@
+WEEK 4 - DAY 3 - TASK 2
+STRUCTURED OUTPUT AND COMMON MISTAKES
+
+1. JSON and Pydantic Validation
+
+- Created a Resume Pydantic model.
+- Required fields: name, skills, years_experience.
+- Tested 5 manually prepared sample resume outputs.
+- JSON parsing: 5/5 valid.
+- Pydantic validation: 5/5 valid.
+
+Note: These were manually prepared examples, not actual LLM responses.
+
+2. Plain Prompt vs JSON Mode
+
+The API experiment was attempted using GPT-4.1-mini.
+
+The API returned:
+429 - You have no credits remaining.
+
+Therefore:
+- Plain prompt: Not tested.
+- JSON mode: Not tested.
+- Invalid JSON count for plain prompt: Not measured.
+- Invalid JSON count for JSON mode: Not measured.
+
+JSON mode helps enforce valid JSON syntax.
+Pydantic validation checks whether the JSON has the required fields and data types.
+
+3. Common Prompt Mistakes
+
+Four bad prompt types were reviewed:
+
+1. Vague instructions
+   Improvement: Clearly specify the information to extract.
+
+2. No output format
+   Improvement: Specify JSON and the required fields.
+
+3. No examples
+   Improvement: Include an example JSON structure.
+
+4. Conflicting instructions
+   Improvement: Give one clear instruction to return JSON only.
+
+Prompt quality check:
+- Improved Prompt 1: Passed
+- Improved Prompt 2: Passed
+- Improved Prompt 3: Passed
+- Improved Prompt 4: Passed
+
+Result: 4/4 improved prompts passed the local content check.
+
+Note: The checker verifies prompt content, not actual LLM response quality.
+
+4. Bonus: Confidence Field
+
+Not tested because API credits were unavailable.
+
+A model-generated confidence score is not automatically reliable.
+It should be evaluated using labeled test data and compared with actual prediction correctness.
+
+5. Conclusion
+
+- Learned structured JSON output.
+- Used json.loads() to parse JSON.
+- Used Pydantic to validate data.
+- Compared plain prompting and JSON mode conceptually.
+- Identified and improved four common prompt mistakes.
+
+API-based experiments remain incomplete because the API account has no credits.

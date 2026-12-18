@@ -1,0 +1,52 @@
+# Week 4 - Day 3 - Task 2
+## Bad Prompts and Improved Prompts
+
+### 1. Vague Instruction
+
+**Bad prompt:**
+Extract useful information from this resume.
+
+**Problem:** It does not specify which information to extract.
+
+**Improved prompt:**
+Extract the candidate's name, technical skills, and years of experience. Return only a JSON object with the fields `name`, `skills`, and `years_experience`.
+
+### 2. No Output Format
+
+**Bad prompt:**
+What are this candidate's skills and experience?
+
+**Problem:** The model can respond in ordinary sentences instead of structured JSON.
+
+**Improved prompt:**
+Extract the candidate's name, skills, and years of experience. Return the result as valid JSON with `name` as a string, `skills` as an array of strings, and `years_experience` as an integer.
+
+### 3. No Examples
+
+**Bad prompt:**
+Extract the resume details into JSON.
+
+**Problem:** It does not show the expected structure.
+
+**Improved prompt:**
+Extract the resume details using this example structure:
+
+```json
+{
+  "name": "Ravi Kumar",
+  "skills": ["Python", "SQL"],
+  "years_experience": 3
+}
+```
+
+Use the actual information from the supplied resume.
+
+### 4. Conflicting Instructions
+
+**Bad prompt:**
+Return only JSON. Explain your answer in a paragraph before the JSON.
+
+**Problem:** The instructions conflict because the response must be JSON only but also include a paragraph.
+
+**Improved prompt:**
+Return only one valid JSON object containing the candidate's name, skills, and years of experience. Do not include explanations, Markdown, or additional text.
