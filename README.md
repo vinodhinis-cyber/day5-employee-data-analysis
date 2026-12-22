@@ -1,12 +1,9 @@
+
 # Employee Data Analysis and API Testing Project
 
 ## Project Overview
 
-This project includes employee data analysis using Python and Pandas, along with API development and integration testing using FastAPI, SQLAlchemy, and pytest.
-
-The data analysis explores salary differences across departments and the relationship between employee age and salary. Matplotlib is used to create visualisations.
-
-The API testing work covers customer endpoints, employee endpoints, and webhook functionality.
+This project includes employee data analysis using Python and Pandas, API development using FastAPI, machine learning ticket classification, and integration testing using pytest.
 
 ## Project Features
 
@@ -22,21 +19,32 @@ The API testing work covers customer endpoints, employee endpoints, and webhook 
 - API key authentication.
 - Webhook signature validation using HMAC.
 
+### Machine Learning and Ticket Prediction
+- Ticket category classification using TF-IDF and Logistic Regression.
+- Priority prediction using a trained classification model.
+- Models saved using joblib.
+- FastAPI prediction endpoint.
+- Model loading once during application startup.
+- Input validation using Pydantic.
+
 ### Integration Testing
 - Integration tests using pytest and FastAPI TestClient.
-- Separate SQLite test database.
-- Tests for successful requests and erro responses.
+- Tests for successful requests and error responses.
+- Employee API and ticket prediction tests.
 - Webhook tests for valid, tampered, and missing signatures.
 - Test coverage reporting using pytest-cov.
 
 ## Project Files
 
-- `analysis.ipynb` – Data cleaning, analysis and visualisations.
-- `analysis.html` – Exported HTML report.
-- `report_summary.md` – Summary of findings and recommendations.
-- `reports/figures/` – Saved charts.
-- `src/` – API application, database, models, schemas and security modules.
-- `tests/` – Integration test files and fixtures.
+- `analysis.ipynb` - Data cleaning, analysis and visualisations.
+- `analysis.html` - Exported HTML report.
+- `report_summary.md` - Summary of findings and recommendations.
+- `reports/figures/` - Saved charts.
+- `src/` - API application, database, models, schemas and security modules.
+- `tests/` - Integration test files and fixtures.
+- `week3_assessment/` - Machine learning assessment scripts and saved models.
+- `week3_assessment/category_model.joblib` - Trained category model.
+- `week3_assessment/priority_model.joblib` - Trained priority model.
 
 ## Requirements
 
@@ -48,47 +56,104 @@ Python 3 and the packages listed in `requirements.txt` are required.
 2. Activate your virtual environment.
 3. Install dependencies:
 
-   ```powershell
-   py -m pip install -r requirements.txt
-   ```
+```powershell
+python -m pip install -r requirements.txt
+```
 
 ## Running the Data Analysis
 
 Start Jupyter:
 
 ```powershell
-py -m jupyter notebook
+python -m jupyter notebook
 ```
 
 Open `analysis.ipynb` and run the notebook cells.
 
-## Running the API
+## Running the APIs
 
-Start the Customer API:
+### Customer API
 
 ```powershell
-py -m uvicorn src.customer_api:app --reload
+python -m uvicorn src.customer_api:app --reload
 ```
+
+### Employee and Ticket Prediction API
+
+```powershell
+python -m uvicorn src.main:app --reload
+```
+
+Open the interactive API documentation:
+
+http://127.0.0.1:8000/docs
+
+## Ticket Prediction API
+
+### POST /predict
+
+Accepts ticket text and returns the predicted category, priority and confidence.
+
+Example request:
+
+```json
+{
+  "text": "I was charged twice for my subscription"
+}
+```
+
+Example response (actual values depend on the trained models):
+
+```json
+{
+  "category": "Billing",
+  "priority": "Low",
+  "confidence": 0.53
+}
+```
+
+### GET /health
+
+Checks whether the API is running.
+
+Example response:
+
+```json
+{
+  "status": "ok"
+}
+```
+
+### Input Validation
+
+Empty or whitespace-only ticket text is rejected with HTTP 422.
 
 ## Running Tests
 
 Run all tests:
 
 ```powershell
-py -m pytest -v
+python -m pytest -v
+```
+
+Run the employee and ticket prediction API tests:
+
+```powershell
+python -m pytest tests/test_main.py -v
 ```
 
 Run tests with coverage:
 
 ```powershell
-py -m pytest --cov=src --cov-report=term-missing
+python -m pytest --cov=src --cov-report=term-missing
 ```
 
 ## Test Results
 
-- Total tests: 23
-- Passed: 23
-- Customer API, Employee API and Webhook tests included.
+The Week 3 ticket prediction and employee API test suite contains 11 tests.
+
+- Passed: 11
+- Failed: 0
 
 ## Visualisations
 

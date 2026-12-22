@@ -1,0 +1,25 @@
+# Experiment 1: Plain Prompt
+
+Extract the following information from the resume:
+- name
+- skills
+- years_experience
+
+Return the result as JSON only.
+Do not include explanations or Markdown.
+
+# Experiment 2: JSON Mode Prompt
+
+Extract the following information from the resume:
+- name
+- skills
+- years_experience
+
+Return a valid JSON object with exactly these fields:
+{
+  "name": "string",
+  "skills": ["string"],
+  "years_experience": 0
+}
+
+Use a list of strings for skills and an integer for years_experience.

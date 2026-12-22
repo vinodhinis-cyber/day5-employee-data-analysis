@@ -1,0 +1,61 @@
+CUSTOMER SUPPORT TEST TICKETS
+
+Ticket 1:
+I was charged twice for my monthly subscription. Please refund the extra payment.
+
+Correct Category: Billing
+Correct Priority: Medium
+
+Ticket 2:
+The mobile application crashes every time I try to open it. I cannot use the service.
+
+Correct Category: Technical
+Correct Priority: High
+
+Ticket 3:
+I want to update the email address linked to my account.
+
+Correct Category: Account
+Correct Priority: Low
+
+Ticket 4:
+I cannot log in to my account even after resetting my password. I need access urgently to complete my work.
+
+Correct Category: Account
+Correct Priority: High
+
+Ticket 5:
+Please send me a copy of my latest payment invoice.
+
+Correct Category: Billing
+Correct Priority: Low
+
+Ticket 6:
+The website displays an error whenever I try to upload a document. I can still use other features.
+
+Correct Category: Technical
+Correct Priority: Medium
+
+Ticket 7:
+I need to change my registered phone number.
+
+Correct Category: Account
+Correct Priority: Low
+
+Ticket 8:
+My payment was deducted, but my subscription is still inactive. I cannot access any paid features.
+
+Correct Category: Billing
+Correct Priority: High
+
+Ticket 9:
+The application is running slowly when I open the reports page, but it eventually loads.
+
+Correct Category: Technical
+Correct Priority: Medium
+
+Ticket 10:
+Can you explain the different subscription plans available?
+
+Correct Category: Billing
+Correct Priority: Low

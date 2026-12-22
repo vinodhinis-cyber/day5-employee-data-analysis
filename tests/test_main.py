@@ -57,5 +57,35 @@ def test_invalid_salary():
 
 def test_empty_name():
     response = client.post("/employees", json={"name": "", "salary": 45000})
-
     assert response.status_code == 422
+
+
+def test_predict_ticket():
+    with TestClient(main.app) as test_client:
+        response = test_client.post("/predict", json={"text": "I was charged twice"})
+
+        assert response.status_code == 200
+
+        data = response.json()
+
+        assert "category" in data
+        assert "priority" in data
+        assert "confidence" in data
+        assert isinstance(data["confidence"], float)
+        assert 0 <= data["confidence"] <= 1
+
+
+def test_predict_empty_text():
+    response = client.post("/predict", json={"text": ""})
+    assert response.status_code == 422
+
+
+def test_predict_whitespace_text():
+    response = client.post("/predict", json={"text": "   "})
+    assert response.status_code == 422
+
+
+def test_health_endpoint():
+    response = client.get("/health")
+    assert response.status_code == 200
+    assert response.json() == {"status": "ok"}
