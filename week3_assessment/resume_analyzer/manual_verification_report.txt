@@ -1,0 +1,51 @@
+RESUME ANALYZER - MANUAL VERIFICATION REPORT
+
+1. API EXTRACTION STATUS
+Model: gpt-4.1-mini
+Temperature: 0
+Output mode: JSON
+
+The API extraction was attempted but could not run because the
+OpenAI account had no remaining API credits.
+
+Successful AI extractions: 0/8
+AI extraction error count: Not available
+
+2. MANUAL VERIFICATION
+
+Three manually prepared reference JSON files were checked
+against their original resumes.
+
+Files checked:
+- resume_01.json
+- resume_02.json
+- resume_03.json
+
+Fields reviewed:
+- Candidate name
+- Skills
+- Years of experience
+- Education
+- Strengths
+- Gaps
+- Skill evidence
+
+Manual factual discrepancies found: 0
+
+3. JSON VALIDATION RESULTS
+
+Valid JSON files: 3/3
+Invalid JSON files: 0/3
+
+All three files passed the JSON syntax and basic field
+structure validation script.
+
+4. CONCLUSION
+
+The schema and extraction prompt were prepared.
+Three manual reference records passed validation and were
+reviewed against their source resumes.
+
+The live AI extraction of all eight resumes and AI extraction
+error measurement remain pending because of the API credit
+limitation.
