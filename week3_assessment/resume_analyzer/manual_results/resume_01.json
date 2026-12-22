@@ -1,0 +1,42 @@
+{
+  "candidate_name": "Ravi Kumar",
+  "skills": [
+    "Python",
+    "Django",
+    "SQL",
+    "REST API",
+    "Git"
+  ],
+  "years_of_experience": 3,
+  "education": [
+    "B.Sc Computer Science"
+  ],
+  "strengths": [
+    "Backend development",
+    "REST API development",
+    "Database application development"
+  ],
+  "gaps": [],
+  "skill_evidence": [
+    {
+      "skill": "Python",
+      "evidence": "Python, Django, SQL, REST API, Git"
+    },
+    {
+      "skill": "Django",
+      "evidence": "Python, Django, SQL, REST API, Git"
+    },
+    {
+      "skill": "SQL",
+      "evidence": "Python, Django, SQL, REST API, Git"
+    },
+    {
+      "skill": "REST API",
+      "evidence": "Python, Django, SQL, REST API, Git"
+    },
+    {
+      "skill": "Git",
+      "evidence": "Python, Django, SQL, REST API, Git"
+    }
+  ]
+}

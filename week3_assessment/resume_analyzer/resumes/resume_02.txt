@@ -1,0 +1,16 @@
+Name: Priya Sharma
+Email: priya@example.com
+Phone: 9000000002
+
+PROFESSIONAL SUMMARY
+Data Analyst with 5 years of experience in data analysis and reporting.
+
+TECHNICAL SKILLS
+Python, Excel, SQL, Power BI, Tableau
+
+WORK EXPERIENCE
+Data Analyst at Data Solutions Ltd.
+Created dashboards and analyzed business data.
+
+EDUCATION
+M.Sc Statistics
