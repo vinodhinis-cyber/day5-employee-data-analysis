@@ -1,0 +1,16 @@
+# Python Developer
+
+**Required Skills**
+- Python
+- Django
+- REST API development
+- SQL
+- Git
+
+**Preferred Experience**
+- 2 or more years of software development experience.
+- Backend development.
+- Database application development.
+
+**Education**
+- Bachelor's degree in Computer Science or a related field.

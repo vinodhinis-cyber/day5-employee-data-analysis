@@ -1,0 +1,42 @@
+[
+  {
+    "resume": "resume_01.txt",
+    "candidate_name": "Ravi Kumar",
+    "expected_skills": ["Python", "Django", "SQL", "REST API", "Git"]
+  },
+  {
+    "resume": "resume_02.txt",
+    "candidate_name": "Priya Sharma",
+    "expected_skills": ["Python", "Excel", "SQL", "Power BI", "Tableau"]
+  },
+  {
+    "resume": "resume_03.txt",
+    "candidate_name": "Arun Kumar",
+    "expected_skills": ["Java", "Spring Boot", "MySQL", "Git"]
+  },
+  {
+    "resume": "resume_04.txt",
+    "candidate_name": "Meena Raj",
+    "expected_skills": ["Python", "TensorFlow", "Scikit-learn", "NLP", "Pandas"]
+  },
+  {
+    "resume": "resume_05.txt",
+    "candidate_name": "Karthik Raj",
+    "expected_skills": ["Python", "FastAPI", "PostgreSQL", "Docker", "Git"]
+  },
+  {
+    "resume": "resume_06.txt",
+    "candidate_name": "Ananya Devi",
+    "expected_skills": ["AWS", "Azure", "Linux", "Kubernetes", "Terraform"]
+  },
+  {
+    "resume": "resume_07.txt",
+    "candidate_name": "Divya Lakshmi",
+    "expected_skills": ["JavaScript", "React", "HTML", "CSS", "TypeScript"]
+  },
+  {
+    "resume": "resume_08.txt",
+    "candidate_name": "Suresh Kumar",
+    "expected_skills": ["SQL", "PostgreSQL", "MySQL", "MongoDB", "Database Administration"]
+  }
+]

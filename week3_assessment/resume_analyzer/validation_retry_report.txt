@@ -1,0 +1,28 @@
+AI RESUME ANALYZER – PART 2
+TASK 1: VALIDATION AND RETRY
+
+1. Pydantic Validation
+- Created ResumeData model.
+- years_of_experience must be between 0 and 50.
+- Skills list must contain at least one item.
+
+2. JSON Validation
+- Used model_validate_json() to validate JSON output.
+
+3. Retry Testing
+- Messy resume: Attempt 1 failed because experience was 65.
+- Attempt 2 succeeded with corrected experience of 5 years.
+- Empty resume: All 3 attempts failed because skills were empty.
+
+4. Logging
+- Created resume_validation.log.
+- Logged validation attempts and simulated token counts.
+
+5. API Limitation
+- OpenAI API test returned HTTP 429.
+- Account had no API credits remaining.
+- Actual LLM retry and actual token usage could not be tested.
+- Retry behavior was demonstrated locally using simulated responses.
+
+
+https://github.com/vinodhinis-cyber/day5-employee-data-analysis/pull/new/feature/resume-validation-retry?utm_source=chatgpt.com

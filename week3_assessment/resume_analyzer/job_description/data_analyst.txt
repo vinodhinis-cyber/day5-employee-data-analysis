@@ -1,0 +1,16 @@
+# Data Analyst
+
+**Required Skills**
+- Python
+- SQL
+- Excel
+- Power BI
+- Tableau
+
+**Preferred Experience**
+- 2 or more years of data analysis experience.
+- Data visualization and dashboard development.
+- Business reporting and analysis.
+
+**Education**
+- Bachelor's or Master's degree in Statistics, Data Science, Computer Science, or a related field.

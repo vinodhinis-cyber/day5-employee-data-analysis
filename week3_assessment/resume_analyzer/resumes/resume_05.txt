@@ -1,0 +1,15 @@
+Name: Karthik Raj
+Email: karthik@example.com
+
+PROFESSIONAL SUMMARY
+Backend Developer with 4 years of experience building web applications.
+
+TECHNICAL SKILLS
+Python, FastAPI, PostgreSQL, Docker, Git
+
+WORK EXPERIENCE
+Backend Developer at Cloud Systems.
+Built REST APIs and deployed containerized applications.
+
+EDUCATION
+B.E Information Technology

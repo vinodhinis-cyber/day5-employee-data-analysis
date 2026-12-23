@@ -1,0 +1,65 @@
+# Week 4 Day 4 - Task 2: Job Description Matching
+
+## 1. Job Descriptions
+Two job descriptions were created:
+- Python Developer
+- Data Analyst
+
+## 2. Matching Method
+A matching prompt was prepared with the following output fields:
+- Score (0-100)
+- Matched skills
+- Missing skills
+- Reasoning
+
+The OpenAI API returned error 429 because no credits remained. Therefore, actual LLM-based matching could not be executed.
+
+## 3. Deterministic Keyword Matching Results
+
+### Python Developer
+
+| Candidate | Score |
+|---|---:|
+| Ravi Kumar | 100 |
+| Priya Sharma | 48 |
+| Arun Kumar | 44 |
+| Meena Raj | 34 |
+
+### Data Analyst
+
+| Candidate | Score |
+|---|---:|
+| Priya Sharma | 100 |
+| Ravi Kumar | 58 |
+| Meena Raj | 34 |
+| Arun Kumar | 30 |
+
+The PDF resumes 05, 06 and 07 duplicate the information in resumes 01, 02 and 03. They were retained in file-level results but represent duplicate candidate records. The scanned resume was not scored because OCR was unavailable.
+
+## 4. Consistency Experiment
+
+The requested experiment requires running each resume-job pair twice using an LLM at temperature 0.
+
+This experiment could not be performed because the OpenAI API returned a 429 no-credits-remaining error. No simulated results are presented as actual LLM consistency measurements.
+
+The deterministic keyword matching method produces repeatable scores when the input resumes and job descriptions remain unchanged.
+
+## 5. Fairness Risks and Human Review
+
+1. Automated scoring may disadvantage candidates whose skills are described using different terminology.
+2. Resume formatting, language, and OCR errors may cause important qualifications to be missed.
+3. Candidates with non-traditional education or career breaks may be unfairly scored.
+4. A human reviewer should verify evidence, consider relevant experience and context, and make the final hiring decision.
+
+## 6. Bonus: Keyword Matching
+
+A deterministic keyword-matching method was implemented using Python.
+
+It calculates:
+- Required skills: 70 points
+- Relevant experience: 20 points
+- Relevant education: 10 points
+
+Results are saved in `keyword_matching_results/keyword_matching_results.json`.
+
+These scores are keyword-based estimates, not validated measures of candidate suitability or LLM-generated scores.

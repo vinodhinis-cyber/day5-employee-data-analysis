@@ -1,0 +1,266 @@
+{
+    "Python Developer": [
+        {
+            "score": 100.0,
+            "matched_skills": [
+                "Python",
+                "Django",
+                "REST API",
+                "SQL",
+                "Git"
+            ],
+            "missing_skills": [],
+            "experience_years": 3.0,
+            "skill_score": 70.0,
+            "experience_score": 20,
+            "education_score": 10,
+            "reasoning": "Matched 5 of 5 required skills. Resume indicates 3 years of experience. Education match: yes.",
+            "resume_file": "resume_01.txt",
+            "candidate_name": "Ravi Kumar"
+        },
+        {
+            "score": 100.0,
+            "matched_skills": [
+                "Python",
+                "Django",
+                "REST API",
+                "SQL",
+                "Git"
+            ],
+            "missing_skills": [],
+            "experience_years": 3.0,
+            "skill_score": 70.0,
+            "experience_score": 20,
+            "education_score": 10,
+            "reasoning": "Matched 5 of 5 required skills. Resume indicates 3 years of experience. Education match: yes.",
+            "resume_file": "resume_05.pdf",
+            "candidate_name": "Ravi Kumar"
+        },
+        {
+            "score": 48.0,
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Django",
+                "REST API",
+                "Git"
+            ],
+            "experience_years": 5.0,
+            "skill_score": 28.0,
+            "experience_score": 20,
+            "education_score": 0,
+            "reasoning": "Matched 2 of 5 required skills. Resume indicates 5 years of experience. Education match: not identified.",
+            "resume_file": "resume_02.txt",
+            "candidate_name": "Priya Sharma"
+        },
+        {
+            "score": 48.0,
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Django",
+                "REST API",
+                "Git"
+            ],
+            "experience_years": 5.0,
+            "skill_score": 28.0,
+            "experience_score": 20,
+            "education_score": 0,
+            "reasoning": "Matched 2 of 5 required skills. Resume indicates 5 years of experience. Education match: not identified.",
+            "resume_file": "resume_06.pdf",
+            "candidate_name": "Priya Sharma"
+        },
+        {
+            "score": 44.0,
+            "matched_skills": [
+                "Git"
+            ],
+            "missing_skills": [
+                "Python",
+                "Django",
+                "REST API",
+                "SQL"
+            ],
+            "experience_years": 2.0,
+            "skill_score": 14.0,
+            "experience_score": 20.0,
+            "education_score": 10,
+            "reasoning": "Matched 1 of 5 required skills. Resume indicates 2 years of experience. Education match: yes.",
+            "resume_file": "resume_03.txt",
+            "candidate_name": "Arun Kumar"
+        },
+        {
+            "score": 44.0,
+            "matched_skills": [
+                "Git"
+            ],
+            "missing_skills": [
+                "Python",
+                "Django",
+                "REST API",
+                "SQL"
+            ],
+            "experience_years": 2.0,
+            "skill_score": 14.0,
+            "experience_score": 20.0,
+            "education_score": 10,
+            "reasoning": "Matched 1 of 5 required skills. Resume indicates 2 years of experience. Education match: yes.",
+            "resume_file": "resume_07.pdf",
+            "candidate_name": "Arun Kumar"
+        },
+        {
+            "score": 34.0,
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Django",
+                "REST API",
+                "SQL",
+                "Git"
+            ],
+            "experience_years": 4.0,
+            "skill_score": 14.0,
+            "experience_score": 20,
+            "education_score": 0,
+            "reasoning": "Matched 1 of 5 required skills. Resume indicates 4 years of experience. Education match: not identified.",
+            "resume_file": "resume_04.txt",
+            "candidate_name": "Meena Raj"
+        }
+    ],
+    "Data Analyst": [
+        {
+            "score": 100.0,
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Excel",
+                "Power BI",
+                "Tableau"
+            ],
+            "missing_skills": [],
+            "experience_years": 5.0,
+            "skill_score": 70.0,
+            "experience_score": 20,
+            "education_score": 10,
+            "reasoning": "Matched 5 of 5 required skills. Resume indicates 5 years of experience. Education match: yes.",
+            "resume_file": "resume_02.txt",
+            "candidate_name": "Priya Sharma"
+        },
+        {
+            "score": 100.0,
+            "matched_skills": [
+                "Python",
+                "SQL",
+                "Excel",
+                "Power BI",
+                "Tableau"
+            ],
+            "missing_skills": [],
+            "experience_years": 5.0,
+            "skill_score": 70.0,
+            "experience_score": 20,
+            "education_score": 10,
+            "reasoning": "Matched 5 of 5 required skills. Resume indicates 5 years of experience. Education match: yes.",
+            "resume_file": "resume_06.pdf",
+            "candidate_name": "Priya Sharma"
+        },
+        {
+            "score": 58.0,
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Excel",
+                "Power BI",
+                "Tableau"
+            ],
+            "experience_years": 3.0,
+            "skill_score": 28.0,
+            "experience_score": 20,
+            "education_score": 10,
+            "reasoning": "Matched 2 of 5 required skills. Resume indicates 3 years of experience. Education match: yes.",
+            "resume_file": "resume_01.txt",
+            "candidate_name": "Ravi Kumar"
+        },
+        {
+            "score": 58.0,
+            "matched_skills": [
+                "Python",
+                "SQL"
+            ],
+            "missing_skills": [
+                "Excel",
+                "Power BI",
+                "Tableau"
+            ],
+            "experience_years": 3.0,
+            "skill_score": 28.0,
+            "experience_score": 20,
+            "education_score": 10,
+            "reasoning": "Matched 2 of 5 required skills. Resume indicates 3 years of experience. Education match: yes.",
+            "resume_file": "resume_05.pdf",
+            "candidate_name": "Ravi Kumar"
+        },
+        {
+            "score": 34.0,
+            "matched_skills": [
+                "Python"
+            ],
+            "missing_skills": [
+                "SQL",
+                "Excel",
+                "Power BI",
+                "Tableau"
+            ],
+            "experience_years": 4.0,
+            "skill_score": 14.0,
+            "experience_score": 20,
+            "education_score": 0,
+            "reasoning": "Matched 1 of 5 required skills. Resume indicates 4 years of experience. Education match: not identified.",
+            "resume_file": "resume_04.txt",
+            "candidate_name": "Meena Raj"
+        },
+        {
+            "score": 30.0,
+            "matched_skills": [],
+            "missing_skills": [
+                "Python",
+                "SQL",
+                "Excel",
+                "Power BI",
+                "Tableau"
+            ],
+            "experience_years": 2.0,
+            "skill_score": 0.0,
+            "experience_score": 20.0,
+            "education_score": 10,
+            "reasoning": "Matched 0 of 5 required skills. Resume indicates 2 years of experience. Education match: yes.",
+            "resume_file": "resume_03.txt",
+            "candidate_name": "Arun Kumar"
+        },
+        {
+            "score": 30.0,
+            "matched_skills": [],
+            "missing_skills": [
+                "Python",
+                "SQL",
+                "Excel",
+                "Power BI",
+                "Tableau"
+            ],
+            "experience_years": 2.0,
+            "skill_score": 0.0,
+            "experience_score": 20.0,
+            "education_score": 10,
+            "reasoning": "Matched 0 of 5 required skills. Resume indicates 2 years of experience. Education match: yes.",
+            "resume_file": "resume_07.pdf",
+            "candidate_name": "Arun Kumar"
+        }
+    ]
+}

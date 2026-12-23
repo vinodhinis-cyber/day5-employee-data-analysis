@@ -1,0 +1,16 @@
+Name: Arun Kumar
+Email: arun@example.com
+Phone: 9000000003
+
+PROFESSIONAL SUMMARY
+Java Developer with 2 years of experience in software development.
+
+TECHNICAL SKILLS
+Java, Spring Boot, MySQL, Git
+
+WORK EXPERIENCE
+Java Developer at Tech Solutions.
+Developed Java applications and REST services.
+
+EDUCATION
+B.E Computer Science

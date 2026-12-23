@@ -1,0 +1,42 @@
+{
+  "candidate_name": "Arun Kumar",
+  "skills": [
+    "Java",
+    "Spring Boot",
+    "MySQL",
+    "Git",
+    "REST APIs"
+  ],
+  "years_of_experience": 2,
+  "education": [
+    "B.E Computer Science"
+  ],
+  "strengths": [
+    "Software development",
+    "Java application development",
+    "REST service development"
+  ],
+  "gaps": [],
+  "skill_evidence": [
+    {
+      "skill": "Java",
+      "evidence": "Java, Spring Boot, MySQL, Git, REST APIs"
+    },
+    {
+      "skill": "Spring Boot",
+      "evidence": "Java, Spring Boot, MySQL, Git, REST APIs"
+    },
+    {
+      "skill": "MySQL",
+      "evidence": "Java, Spring Boot, MySQL, Git, REST APIs"
+    },
+    {
+      "skill": "Git",
+      "evidence": "Java, Spring Boot, MySQL, Git, REST APIs"
+    },
+    {
+      "skill": "REST APIs",
+      "evidence": "Java, Spring Boot, MySQL, Git, REST APIs"
+    }
+  ]
+}

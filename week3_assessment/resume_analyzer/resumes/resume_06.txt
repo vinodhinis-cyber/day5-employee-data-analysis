@@ -1,0 +1,15 @@
+Name: Ananya Devi
+Email: ananya@example.com
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 3 years of experience managing cloud infrastructure.
+
+TECHNICAL SKILLS
+AWS, Azure, Linux, Kubernetes, Terraform
+
+WORK EXPERIENCE
+Cloud Engineer at NextGen Solutions.
+Managed cloud infrastructure and automated deployments.
+
+EDUCATION
+B.Tech Information Technology

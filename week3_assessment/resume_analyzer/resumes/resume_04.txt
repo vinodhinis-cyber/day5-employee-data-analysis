@@ -1,0 +1,16 @@
+Name: Meena Raj
+Email: meena@example.com
+Phone: 9000000004
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 4 years of experience.
+
+TECHNICAL SKILLS
+Python, TensorFlow, Scikit-learn, NLP, Pandas
+
+WORK EXPERIENCE
+ML Engineer at Smart Data Labs.
+Built machine learning models and data pipelines.
+
+EDUCATION
+M.Tech Artificial Intelligence
