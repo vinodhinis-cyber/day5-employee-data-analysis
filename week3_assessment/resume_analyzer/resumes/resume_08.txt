@@ -1,0 +1,15 @@
+Name: Suresh Kumar
+Email: suresh@example.com
+
+PROFESSIONAL SUMMARY
+Database Administrator with 6 years of experience managing relational databases.
+
+TECHNICAL SKILLS
+SQL, PostgreSQL, MySQL, MongoDB, Database Administration
+
+WORK EXPERIENCE
+Database Administrator at DataCore Technologies.
+Managed databases, optimized SQL queries, and maintained data security.
+
+EDUCATION
+M.Sc Computer Science

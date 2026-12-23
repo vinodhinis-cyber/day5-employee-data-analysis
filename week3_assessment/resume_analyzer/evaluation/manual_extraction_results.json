@@ -1,0 +1,23 @@
+[
+  {
+    "resume": "resume_01.txt",
+    "candidate_name": "Ravi Kumar",
+    "extracted_skills": [
+      "Python", "Django", "SQL", "REST API", "Git"
+    ]
+  },
+  {
+    "resume": "resume_02.txt",
+    "candidate_name": "Priya Sharma",
+    "extracted_skills": [
+      "Python", "Excel", "SQL", "Power BI", "Tableau"
+    ]
+  },
+  {
+    "resume": "resume_03.txt",
+    "candidate_name": "Arun Kumar",
+    "extracted_skills": [
+      "Java", "Spring Boot", "MySQL", "Git", "REST APIs"
+    ]
+  }
+]

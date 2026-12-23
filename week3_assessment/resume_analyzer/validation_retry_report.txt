@@ -23,3 +23,6 @@ TASK 1: VALIDATION AND RETRY
 - Account had no API credits remaining.
 - Actual LLM retry and actual token usage could not be tested.
 - Retry behavior was demonstrated locally using simulated responses.
+
+
+https://github.com/vinodhinis-cyber/day5-employee-data-analysis/pull/new/feature/resume-validation-retry?utm_source=chatgpt.com

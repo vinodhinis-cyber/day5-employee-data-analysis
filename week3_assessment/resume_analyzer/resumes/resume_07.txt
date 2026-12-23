@@ -1,0 +1,15 @@
+Name: Divya Lakshmi
+Email: divya@example.com
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 3 years of experience building responsive websites.
+
+TECHNICAL SKILLS
+JavaScript, React, HTML, CSS, TypeScript
+
+WORK EXPERIENCE
+Frontend Developer at WebTech Solutions.
+Developed responsive web applications and user interfaces.
+
+EDUCATION
+B.Sc Computer Science
