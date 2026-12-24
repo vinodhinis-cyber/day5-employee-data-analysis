@@ -1,0 +1,73 @@
+[
+    {
+        "name": "Ravi Kumar",
+        "valid": true,
+        "data": {
+            "name": "Ravi Kumar",
+            "skills": [
+                "Python",
+                "Django",
+                "SQL",
+                "REST APIs"
+            ],
+            "years_experience": 4
+        }
+    },
+    {
+        "name": "Priya Sharma",
+        "valid": true,
+        "data": {
+            "name": "Priya Sharma",
+            "skills": [
+                "Excel",
+                "SQL",
+                "Power BI",
+                "Python"
+            ],
+            "years_experience": 3
+        }
+    },
+    {
+        "name": "Arun Patel",
+        "valid": true,
+        "data": {
+            "name": "Arun Patel",
+            "skills": [
+                "Python",
+                "TensorFlow",
+                "PyTorch",
+                "scikit-learn"
+            ],
+            "years_experience": 6
+        }
+    },
+    {
+        "name": "Meena Das",
+        "valid": true,
+        "data": {
+            "name": "Meena Das",
+            "skills": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "React"
+            ],
+            "years_experience": 2
+        }
+    },
+    {
+        "name": "Karthik Rao",
+        "valid": true,
+        "data": {
+            "name": "Karthik Rao",
+            "skills": [
+                "AWS",
+                "Docker",
+                "Kubernetes",
+                "Linux",
+                "Terraform"
+            ],
+            "years_experience": 8
+        }
+    }
+]

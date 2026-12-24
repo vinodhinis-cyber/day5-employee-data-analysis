@@ -1,0 +1,48 @@
+
+[
+  {
+    "id": 1,
+    "paragraph": "Ravi Kumar is a Python developer with 4 years of experience. He works with Python, Django, SQL, and REST APIs.",
+    "expected": {
+      "name": "Ravi Kumar",
+      "skills": ["Python", "Django", "SQL", "REST APIs"],
+      "years_experience": 4
+    }
+  },
+  {
+    "id": 2,
+    "paragraph": "Priya Sharma is a data analyst with 3 years of experience using Excel, SQL, Power BI, and Python.",
+    "expected": {
+      "name": "Priya Sharma",
+      "skills": ["Excel", "SQL", "Power BI", "Python"],
+      "years_experience": 3
+    }
+  },
+  {
+    "id": 3,
+    "paragraph": "Arun Patel is a machine learning engineer with 6 years of experience in Python, TensorFlow, PyTorch, and scikit-learn.",
+    "expected": {
+      "name": "Arun Patel",
+      "skills": ["Python", "TensorFlow", "PyTorch", "scikit-learn"],
+      "years_experience": 6
+    }
+  },
+  {
+    "id": 4,
+    "paragraph": "Meena Das is a frontend developer with 2 years of experience working with HTML, CSS, JavaScript, and React.",
+    "expected": {
+      "name": "Meena Das",
+      "skills": ["HTML", "CSS", "JavaScript", "React"],
+      "years_experience": 2
+    }
+  },
+  {
+    "id": 5,
+    "paragraph": "Karthik Rao is a cloud engineer with 8 years of experience in AWS, Docker, Kubernetes, Linux, and Terraform.",
+    "expected": {
+      "name": "Karthik Rao",
+      "skills": ["AWS", "Docker", "Kubernetes", "Linux", "Terraform"],
+      "years_experience": 8
+    }
+  }
+]

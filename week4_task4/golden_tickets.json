@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "text": "I was charged twice for my monthly subscription.",
+    "category": "Billing",
+    "priority": "High"
+  },
+  {
+    "id": 2,
+    "text": "Please send me an invoice for last month's payment.",
+    "category": "Billing",
+    "priority": "Low"
+  },
+  {
+    "id": 3,
+    "text": "My refund has not arrived after ten business days.",
+    "category": "Billing",
+    "priority": "High"
+  },
+  {
+    "id": 4,
+    "text": "I want to update the credit card used for payment.",
+    "category": "Billing",
+    "priority": "Medium"
+  },
+  {
+    "id": 5,
+    "text": "Why was an additional service fee added to my bill?",
+    "category": "Billing",
+    "priority": "Medium"
+  },
+  {
+    "id": 6,
+    "text": "The application crashes whenever I open the dashboard.",
+    "category": "Technical",
+    "priority": "High"
+  },
+  {
+    "id": 7,
+    "text": "I cannot log in because the website displays a server error.",
+    "category": "Technical",
+    "priority": "High"
+  },
+  {
+    "id": 8,
+    "text": "The search feature is responding very slowly.",
+    "category": "Technical",
+    "priority": "Medium"
+  },
+  {
+    "id": 9,
+    "text": "The latest update caused the mobile app to stop syncing.",
+    "category": "Technical",
+    "priority": "High"
+  },
+  {
+    "id": 10,
+    "text": "How can I change the notification settings?",
+    "category": "Technical",
+    "priority": "Low"
+  },
+  {
+    "id": 11,
+    "text": "I need to change the email address linked to my account.",
+    "category": "Account",
+    "priority": "Medium"
+  },
+  {
+    "id": 12,
+    "text": "Please help me reset my forgotten password.",
+    "category": "Account",
+    "priority": "Medium"
+  },
+  {
+    "id": 13,
+    "text": "My account was locked and I cannot access my profile.",
+    "category": "Account",
+    "priority": "High"
+  },
+  {
+    "id": 14,
+    "text": "I would like to update my profile name.",
+    "category": "Account",
+    "priority": "Low"
+  },
+  {
+    "id": 15,
+    "text": "Please delete my account and all associated personal information.",
+    "category": "Account",
+    "priority": "High"
+  }
+]
