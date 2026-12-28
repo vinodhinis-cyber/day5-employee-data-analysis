@@ -4,3 +4,5 @@ __pycache__/
 .pytest_cache/
 .coverage
 ~$*
+
+week5_day1/usage_tracking/usage.db

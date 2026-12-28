@@ -1,0 +1,12 @@
+
+{
+    "models": {
+        "gpt-4.1-mini": {
+            "input_price_per_million": 0.40,
+            "output_price_per_million": 1.60,
+            "context_limit": 1047576,
+            "encoding": "o200k_base"
+        }
+    },
+    "daily_budget_usd": 1.00
+}
