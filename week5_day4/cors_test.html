@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CORS Browser Test</title>
+</head>
+<body>
+    <h2>Week 5 Day 4 - CORS Test</h2>
+
+    <button onclick="testAPI()">Test Chat API</button>
+
+    <pre id="result">Click the button to test.</pre>
+
+    <script>
+        async function testAPI() {
+            const result = document.getElementById("result");
+
+            try {
+                const response = await fetch(
+                    "http://127.0.0.1:8001/chat",
+                    {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json"
+                        },
+                        body: JSON.stringify({
+                            message: "Hello from browser"
+                        })
+                    }
+                );
+
+                const data = await response.json();
+                result.textContent = JSON.stringify(data, null, 2);
+            } catch (error) {
+                result.textContent = "Browser CORS error: " + error.message;
+                console.error(error);
+            }
+        }
+    </script>
+</body>
+</html>
